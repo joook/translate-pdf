@@ -1,0 +1,680 @@
+﻿英文,中文
+software architecture,软件架构
+accidental architect,意外成为架构师的人
+architecture decision,架构决策
+software architect,软件架构师
+trade-off,权衡
+generative AI,生成式人工智能
+microservices,微服务
+architecture style,架构风格
+architecture characteristics,架构特性
+logical components,逻辑组件
+domain,领域
+entity,实体
+workflow,工作流
+layered architecture,分层架构
+Business,业务层
+Services,服务层
+Presentation,表示层
+trade-off analysis,权衡分析
+choreography,协同
+orchestration,编排
+business domain,业务领域
+reactive-based framework,响应式框架
+scalability,可伸缩性
+performance,性能
+availability,可用性
+architecture vitality,架构生命力
+structural decay,结构退化
+agility,敏捷性
+problem domain,问题域
+user interface,用户界面
+fitness function,适应度函数
+technical breadth,技术广度
+technical depth,技术深度
+problem space,问题空间
+stakeholders,利益相关者
+design pattern,设计模式
+customer relationship management,客户关系管理
+database schema,数据库模式
+application silos,应用孤岛
+topologies,拓扑结构
+soft skills,软技能
+component,组件
+modularity,模块化
+coupling,耦合
+connascence,共生性
+architectural thinking,架构思维
+business drivers,业务驱动因素
+architectural concerns,架构关注点
+strategic decisions,战略决策
+tactical decisions,战术决策
+monolithic layered architecture,单体分层架构
+elasticity,弹性
+fault tolerance,容错性
+data consistency,数据一致性
+maintainability,可维护性
+readability,可读性
+knowledge pyramid,知识金字塔
+antipattern,反模式
+Frozen Caveman antipattern,冰封穴居人反模式
+20-minute rule,20 分钟法则
+technology bubbles,技术泡泡
+technology radar,技术雷达
+Technology Advisory Board,技术顾问委员会
+Hold,暂缓
+Assess,评估
+Trial,试用
+Adopt,采用
+spike,探索性开发
+blip,光点
+technology portfolio,技术组合
+LLM,大语言模型
+messaging,消息传递
+Bid Producer,出价生成
+Bid Capture,出价采集
+Bid Tracking,出价跟踪
+Bid Analytics,出价分析
+queue,队列
+point-to-point,点对点
+topic,主题
+publish-and-subscribe,发布与订阅
+extensibility,可扩展性
+Bid History,出价历史
+consumer,消费者
+homogeneous contracts,同构契约
+data contract,数据契约
+autoscaling,自动伸缩
+load balancing,负载均衡
+Advanced Message Queuing Protocol,高级消息队列协议
+exchange,交换机
+Bottleneck Trap,瓶颈陷阱
+critical path,关键路径
+proof of concept,概念验证
+technical debt,技术债务
+user stories,用户故事
+code reviews,代码审查
+reuse,复用
+module,模块
+implicit architecture characteristic,隐式架构特性
+granularity,粒度
+Spaghetti Architecture,意大利面条式架构
+Distributed Monoliths,分布式单体
+Big Ball of Distributed Mud,分布式大泥球
+package,包
+namespace,命名空间
+visibility,可见性
+scope,作用域
+metaobject protocol,元对象协议
+backward compatibility,向后兼容
+ACM,美国计算机协会
+encapsulation,封装
+fully qualified name,完全限定名
+classpath,类路径
+class loader,类加载器
+cohesion,内聚
+functional cohesion,功能内聚
+sequential cohesion,顺序内聚
+communicational cohesion,通信内聚
+procedural cohesion,过程内聚
+temporal cohesion,时间内聚
+logical cohesion,逻辑内聚
+coincidental cohesion,偶然内聚
+Cyclomatic Complexity,圈复杂度
+Lack of Cohesion in Methods,方法内聚缺失度
+incidental coupling,偶然耦合
+graph theory,图论
+call graph,调用图
+afferent coupling,传入耦合
+efferent coupling,传出耦合
+Abstractness,抽象度
+Instability,不稳定性
+Distance from the Main Sequence,与主序列的距离
+Zone of Uselessness,无用区
+Zone of Pain,痛苦区
+essential complexity,本质复杂度
+accidental complexity,偶然复杂度
+static connascence,静态共生性
+Connascence of Name,名称共生性
+Connascence of Type,类型共生性
+Connascence of Meaning,含义共生性
+Connascence of Convention,约定共生性
+Connascence of Position,位置共生性
+Connascence of Algorithm,算法共生性
+dynamic connascence,动态共生性
+Connascence of Execution,执行共生性
+Connascence of Timing,时序共生性
+race condition,竞态条件
+Connascence of Values,值共生性
+transactions,事务
+Connascence of Identity,同一性共生性
+strength,强度
+magic value,魔法值
+locality,局部性
+domain-driven design,领域驱动设计
+bounded context,限界上下文
+degree,程度
+Singleton,单例
+structural design,结构设计
+non-functional requirements,非功能性需求
+functional requirements,功能性需求
+quality attributes,质量属性
+function point analysis,功能点分析
+non-function points,非功能点
+security,安全性
+operational architectural characteristics,运行类架构特性
+explicit architectural characteristics,显式架构特性
+reliability,可靠性
+low latency,低延迟
+structural architectural characteristics,结构类架构特性
+cross-cutting architectural characteristics,横切架构特性
+interoperability,互操作性
+compatibility,兼容性
+learnability,易学性
+ISO,国际标准化组织
+performance efficiency,性能效率
+coexistence,共存性
+usability,易用性
+accessibility,无障碍性
+recoverability,可恢复性
+confidentiality,保密性
+integrity,完整性
+nonrepudiation,不可否认性
+accountability,可追责性
+authenticity,真实性
+reusability,可复用性
+analyzability,可分析性
+modifiability,可修改性
+testability,可测试性
+portability,可移植性
+adaptability,适应性
+installability,可安装性
+replaceability,可替换性
+functional suitability,功能适合性
+functional completeness,功能完备性
+functional correctness,功能正确性
+functional appropriateness,功能恰当性
+ubiquitous language,统一语言
+Agile software development,敏捷软件开发
+domain concerns,领域关注点
+time to market,产品上市时间
+composite architectural characteristic,复合架构特性
+deployability,可部署性
+auditability,可审计性
+architecture katas,架构演练
+integration points,集成点
+user experience,用户体验
+customizability,可定制性
+microkernel architectural style,微内核架构风格
+plug-in architecture,插件架构
+Template Method,模板方法
+sacrificial architecture,可舍弃架构
+internationalization,国际化
+stability,稳定性
+Ivory Tower architecture antipattern,象牙塔架构反模式
+outliers,异常值
+first contentful paint,首次内容绘制
+first CPU idle,CPU 首次空闲
+performance budgets,性能预算
+connected components,连通分量
+code coverage,代码覆盖率
+test-driven development,测试驱动开发
+assertions,断言
+architectural governance,架构治理
+governance,治理
+Extreme Programming,极限编程
+continuous integration,持续集成
+evolutionary computing,演化计算
+genetic algorithms,遗传算法
+traveling salesperson problem,旅行商问题
+evolutionary architecture,演进式架构
+architectural fitness function,架构适应度函数
+chaos engineering,混沌工程
+cyclic dependencies,循环依赖
+Big Ball of Mud,大泥球
+evolvability,可演进性
+architecture quantum,架构量子
+synchronous communication,同步通信
+semantic coupling,语义耦合
+implementation coupling,实现耦合
+static coupling,静态耦合
+dynamic coupling,动态耦合
+loose coupling,松耦合
+tight coupling,紧耦合
+asynchronous communication,异步通信
+persistence,持久化
+containers,容器
+component-based thinking,基于组件的思维
+subdomains,子域
+Payment Processing,付款处理
+Order Fulfillment,订单履行
+logical architecture,逻辑架构
+physical architecture,物理架构
+actors,参与者
+repository,存储库
+feedback loop,反馈循环
+greenfield systems,从零开始构建的新系统
+order-entry system,订单录入系统
+Workflow approach,工作流法
+happy path,正常路径
+Item Browser,商品浏览
+Order Placement,下单
+Order Payment,订单付款
+Customer Notification,客户通知
+Order Shipment,订单发货
+Order Tracking,订单跟踪
+user journeys,用户旅程
+Actor/Action approach,参与者／动作法
+Item Search,商品搜索
+Item Details,商品详情
+Order Cancel,取消订单
+Customer Registration,客户注册
+Customer Profile,客户资料
+Inventory Management,库存管理
+Supplier Ordering,供应商订货
+Validate Order,验证订单
+Entity Trap,实体陷阱
+CRUD,增删改查
+fan-in coupling,扇入耦合
+fan-out coupling,扇出耦合
+temporal coupling,时间耦合
+Law of Demeter,迪米特法则
+Principle of Least Knowledge,最少知识原则
+Item Pricing,商品定价
+Email Notification,邮件通知
+Video Streamer,视频推流
+Bid Streamer,出价推流
+Bid Tracker,出价跟踪器
+system of record,权威记录系统
+Auction Session,拍卖会话
+Payment,付款
+Auctioneer Capture,拍卖师出价采集
+architecture pattern,架构模式
+component topology,组件拓扑
+modular monolith,模块化单体
+automated provisioning,自动化资源配置
+data topology,数据拓扑
+PC,个人计算机
+unitary architecture,单机架构
+two-tier,两层架构
+three-tier architecture,三层架构
+Common Object Request Broker Architecture,公共对象请求代理体系结构
+Distributed Component Object Model,分布式组件对象模型
+serialization,序列化
+top-level partitioning,顶层划分
+layered monolith,分层单体
+Model-View-Controller,模型－视图－控制器
+domain partitioning,领域划分
+Inverse Conway Maneuver,逆康威操作
+team topologies,团队拓扑
+technical partitioning,技术划分
+pipeline architecture,管道架构
+service-based architecture,基于服务的架构
+event-driven architecture,事件驱动架构
+space-based architecture,基于空间的架构
+service-oriented architecture,面向服务的架构
+fallacies of distributed computing,分布式计算的谬误
+circuit breakers,断路器
+round-trip latency,往返延迟
+long tail latency,长尾延迟
+stamp coupling,标记耦合
+VPN,虚拟专用网络
+versioning,版本管理
+compensating updates,补偿更新
+observability,可观测性
+stream-aligned teams,流对齐团队
+enabling teams,赋能团队
+complicated-subsystem teams,复杂子系统团队
+cognitive load,认知负荷
+platform teams,平台团队
+n-tiered,n 层架构
+Architecture by Implication,隐含架构
+Accidental Architecture,偶然架构
+Database,数据库层
+on-premises,本地部署
+separation of concerns,关注点分离
+Business Delegate,业务委托
+Fast-Lane Reader,快速通道读取器
+layers of isolation,隔离层
+Architecture Sinkhole,架构陷阱
+mean time to recover,平均恢复时间
+mock,模拟对象
+stub,桩
+Hardware,硬件层
+Kernel,内核层
+System Call Interface,系统调用接口层
+User,用户层
+Open Systems Interconnection,开放系统互连
+Physical,物理层
+Data Link,数据链路层
+Network,网络层
+Transport,传输层
+Application,应用层
+feasibility,可行性
+WAR,Web 归档
+EAR,企业归档
+monolithic structure,单体结构
+modular structure,模块化结构
+peer-to-peer communication,点对点通信
+DLL Hell,DLL 地狱
+JAR Hell,JAR 地狱
+mediator approach,中介者方式
+unstructured monolith,无结构单体
+pipes and filters architecture,管道与过滤器架构
+pipe,管道
+filter,过滤器
+Producer,生产者
+source,源
+Transformer,转换器
+map,映射
+Tester,测试器
+reduce,归约
+compositional reuse,组合复用
+Capture Raw Data,采集原始数据
+Time Series Selector,时间序列选择器
+Trend Analyzer,趋势分析器
+Graphing Tool,绘图工具
+Standard,标准工作流
+Express,快速工作流
+tag,标签
+Duration Calculator,时长计算器
+electronic data interchange,电子数据交换
+"extract, transform, and load",抽取、转换和加载
+Service Info Capture,服务信息采集
+Duration,时长
+Uptime,运行时间
+Uptime Calculator,运行时间计算器
+Database Output,数据库输出
+core system,核心系统
+plug-in,插件
+registry,注册表
+Open Service Gateway Initiative,开放服务网关倡议
+microkern-ality,微内核化程度
+linter,代码检查工具
+abstract syntax tree,抽象语法树
+adapter,适配器
+dependency-free plug-ins,无依赖插件
+transitive dependency,传递依赖
+rules engine,规则引擎
+domain service,领域服务
+remote procedure call,远程过程调用
+service locator pattern,服务定位器模式
+API Gateway,API 网关
+API Facade,API 门面层
+ACID transactions,ACID 事务
+atomicity,原子性
+consistency,一致性
+isolation,隔离性
+durability,持久性
+BASE transactions,BASE 事务
+basic availability,基本可用
+soft state,软状态
+eventual consistency,最终一致性
+reverse proxy,反向代理
+entity objects,实体对象
+failover,故障转移
+EDA,事件驱动架构
+request-based model,基于请求的模型
+request orchestrator,请求编排器
+request processor,请求处理器
+event-based model,基于事件的模型
+fire-and-forget,发后即忘
+initiating event,初始事件
+event broker,事件代理
+event processor,事件处理器
+derived event,派生事件
+event channel,事件通道
+topic exchange,主题交换机
+Notification,通知
+Inventory,库存
+Warehouse,仓库
+poison event,毒事件
+payment applied,付款成功
+payment denied,付款被拒
+Shipping,发货
+event,事件
+message,消息
+mediated event-driven architecture,中介式事件驱动架构
+Fraud Detection,欺诈检测
+Credit Limit,信用额度
+event payload,事件载荷
+Decline Purchase,拒绝购买
+Extend Credit Limit,提高信用额度
+Swarm of Gnats,蚋群
+extensible derived event,可扩展派生事件
+Email Analyzer,邮件分析器
+request/reply processing,请求－应答处理
+Workflow Event,工作流事件
+Dynamic Quantum Entanglement,动态量子纠缠
+Portfolio Management,投资组合管理
+Trade Order,交易指令
+complex event processing,复杂事件处理
+semantic decoupling,语义解耦
+payload,载荷
+data-based event payload,基于数据的事件载荷
+key-based event payload,基于键的事件载荷
+vendor MIME type,厂商专用 MIME 类型
+consumer-driven contracts,消费者驱动契约
+anemic event,贫血事件
+resiliency,韧性
+workflow delegate,工作流委托
+Workflow Processor,工作流处理器
+basket,一篮子
+Trade Placement Error,交易下单错误
+"first-in, first-out",先进先出
+Event Forwarding,事件转发
+durable subscriber,持久订阅者
+event streaming,事件流式传输
+persistent message queue,持久化消息队列
+synchronous send,同步发送
+client acknowledge mode,客户端确认模式
+auto acknowledge mode,自动确认模式
+Last Participant Support,最后参与者支持
+pseudosynchronous communications,伪同步通信
+request queue,请求队列
+reply queue,应答队列
+correlation ID,关联 ID
+message selector,消息选择器
+choreographed EDA,协同式事件驱动架构
+mediator topology,中介者拓扑
+event mediator,事件中介者
+derived message,派生消息
+Business Process Execution Language,业务流程执行语言
+Business Process Management,业务流程管理
+monolithic database topology,单体数据库拓扑
+backpressure point,背压点
+domain database topology,领域数据库拓扑
+dedicated database topology,专用数据库拓扑
+database-per-service,每服务一数据库
+governance mesh,治理网络
+competing consumers,竞争消费者
+consumer groups,消费者组
+nondeterministic workflow,非确定性工作流
+Bidder Tracker,竞拍者跟踪器
+scale out,横向扩展
+tuple space,元组空间
+replicated in-memory data grid,复制式内存数据网格
+processing unit,处理单元
+data pump,数据泵
+virtualized middleware,虚拟化中间件
+messaging grid,消息网格
+data grid,数据网格
+processing grid,处理网格
+deployment manager,部署管理器
+data writer,数据写入器
+data reader,数据读取器
+replication engine,复制引擎
+round-robin algorithm,轮询算法
+next-available algorithm,下一可用算法
+replicated cache,复制式缓存
+distributed cache,分布式缓存
+member list,成员列表
+near-cache,近端缓存
+full backing cache,完整后端缓存
+front cache,前端缓存
+eviction policy,淘汰策略
+Order Placement Orchestrator,下单编排器
+value-driven message,值驱动消息
+data hub,数据枢纽
+reverse data pump,反向数据泵
+data abstraction layer,数据抽象层
+data access layer,数据访问层
+backing database,后端数据库
+data mesh,数据网格架构
+cold start,冷启动
+data collision,数据冲突
+active/active,双活
+replication latency,复制延迟
+orchestration-driven service-oriented architecture,编排驱动的面向服务架构
+taxonomy,分类体系
+semantic diffusion,语义扩散
+business services,业务服务
+enterprise services,企业服务
+application services,应用服务
+infrastructure services,基础设施服务
+orchestration engine,编排引擎
+integration hub,集成中心
+enterprise service bus,企业服务总线
+message bus,消息总线
+leaky abstraction,抽象泄漏
+Accidental SOA,偶然形成的面向服务架构
+enterprise resource planning,企业资源规划
+session replication,会话复制
+share nothing,无共享
+multitenant infrastructure,多租户基础设施
+data isolation,数据隔离
+single source of truth,单一事实来源
+operational reuse,运行层面的复用
+Sidecar,边车
+service mesh,服务网格
+service plane,服务平面
+service discovery,服务发现
+monolithic frontend,单体前端
+micro-frontends,微前端
+protocol-aware heterogeneous interoperability,协议感知的异构互操作性
+polyglot environment,多语言环境
+orchestration service,编排服务
+Front Controller,前端控制器
+Saga pattern,Saga 模式
+compensating transaction framework,补偿事务框架
+cloud-native,云原生
+serverless,无服务器
+Grains of Sand,沙粒
+software bill of materials,软件物料清单
+Alert Staff,通知医务人员
+Display Vital Signs,显示生命体征
+architecture isomorphism,架构同构
+isomorphism,同构
+Architectural Decision Records,架构决策记录
+Override,覆盖
+Backends for Frontends,前端专用后端
+Streamer,推流器
+Video Capture,视频采集
+Bidder Streams,竞拍者数据流
+domain coupling,领域耦合
+operational coupling,运行层面的耦合
+semantic drift,语义漂移
+Hexagonal architecture,六边形架构
+Ports and Adapters,端口与适配器
+data fidelity,数据保真度
+Orthogonal Reuse,正交复用
+orthogonal coupling,正交耦合
+Command-Query-Responsibility-Segregation,命令查询职责分离
+Broker-Domain,代理－领域
+Domain-Broker,领域－代理
+Single-Broker,单代理
+Covering Your Assets antipattern,明哲保身反模式
+Groundhog Day antipattern,土拨鼠之日反模式
+Email-Driven Architecture antipattern,电子邮件驱动架构反模式
+last responsible moment,最后责任时刻
+Analysis Paralysis,分析瘫痪
+architecturally significant,具有架构重要性
+Proposed,已提议
+Accepted,已接受
+Superseded,已被取代
+architecture review board,架构评审委员会
+Request for Comments,征求意见
+full-time equivalency,全职当量
+Real-time Transport Protocol,实时传输协议
+FIFO,先进先出
+event sourcing,事件溯源
+risk storming,风险风暴
+risk assessment matrix,风险评估矩阵
+signal-to-noise ratio,信噪比
+facilitator,主持人
+Elastic Load Balancer,弹性负载均衡器
+Push Expansion Servers,推送扩展服务器
+story grooming,梳理用户故事
+Health Insurance Portability and Accountability Act,健康保险可携性与责任法案
+Call Accepter,呼叫接入
+Call Router,呼叫路由
+Case Management,病例管理
+Nurse Profile Management,护士资料管理
+Medical Records Interface,病历接口
+Diagnostics Engine Interface,诊断引擎接口
+service-level agreement,服务级别协议
+service-level objective,服务级别目标
+variable scalability,可变伸缩性
+Ambulance pattern,救护车模式
+Diagnostics Outbreak Cache Server,疫情诊断缓存服务器
+representational consistency,表示一致性
+low-fidelity artifacts,低保真制品
+Irrational Artifact Attachment,对制品的非理性依恋
+layers,图层
+stencil,模具
+magnets,磁吸点
+Unified Modeling Language,统一建模语言
+class diagram,类图
+sequence diagram,顺序图
+Context,上下文
+Container,容器
+Class,类
+computer-assisted software engineering,计算机辅助软件工程
+control-freak architect,控制狂型架构师
+armchair architect,纸上谈兵型架构师
+effective architect,卓有成效的架构师
+Reference Manager,参考数据管理器
+parallel loader pattern,并行加载器模式
+Elastic Leadership,弹性领导力
+process loss,过程损失
+Brooks’s Law,布鲁克斯定律
+pluralistic ignorance,多元无知
+diffusion of responsibility,责任分散
+Law of Diminishing Returns,收益递减定律
+Hawthorne effect,霍桑效应
+definition of done,完成的定义
+layered stack,分层技术栈
+inversion of control,控制反转
+facilitation,引导
+five nines,五个九
+change control,变更控制
+4 Cs of architecture leadership,架构领导力四个 C
+communication,沟通
+collaboration,协作
+clear,清晰
+concise,简洁
+lunch and learn,午间学习会
+flow,心流
+intersections of architecture,架构的交汇点
+deployment pipeline,部署流水线
+in-memory replicated cache,复制式内存缓存
+structural integrity,结构完整性
+constraint,约束
+elastic scale,弹性伸缩
+polyglot databases,混合使用多种类型的数据库
+continuous delivery,持续交付
+Strangler Pattern,绞杀者模式
+feature toggles,功能开关
+domain-to-architecture isomorphism,领域与架构的同构性
+Big Design Up Front,前期大设计
+residuality theory,残余性理论
+stressors,压力源
+residues,残余
+guardrails,防护措施
+evals,结果评估
+shared library,共享库
+shared service,共享服务
+code volatility,代码易变性
+churn,代码变动
+Out of Context antipattern,脱离情境反模式
+knowledge triangle,知识三角形

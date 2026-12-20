@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "numbers",
+    "units",
+    "urls",
+    "references",
+    "terms",
+    "unchanged",
+    "font_size"
+  ],
+  "font_delta": 1.5,
+  "complex_blocks": 40,
+  "require_semantic": true,
+  "require_visual": true
+}

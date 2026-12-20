@@ -1,0 +1,31 @@
+{
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "style": "忠实直译，不加译者注",
+  "scope": "全书",
+  "first_occurrence": "中文（英文原文）",
+  "subsequent_occurrence": "中文",
+  "translate": [
+    "标题",
+    "正文",
+    "图题",
+    "图注",
+    "脚注",
+    "目录",
+    "书签"
+  ],
+  "preserve": [
+    "插图及图内英文",
+    "表格",
+    "代码",
+    "公式"
+  ],
+  "index": "中英对照",
+  "model": "当前对话",
+  "external_api": false,
+  "cross_file_links": false,
+  "public_glossaries": [],
+  "batch_pages": 5,
+  "batch_chars": 12000,
+  "context_pages": 1
+}

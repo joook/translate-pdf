@@ -1,0 +1,11 @@
+{
+  "fonts": {
+    "body": "C:/Windows/Fonts/simsun.ttc",
+    "heading": "C:/Windows/Fonts/simhei.ttf",
+    "caption": "C:/Windows/Fonts/simkai.ttf"
+  },
+  "min_font_size": 7,
+  "line_spacing": 1.22,
+  "heading_size": 13,
+  "preview": true
+}
